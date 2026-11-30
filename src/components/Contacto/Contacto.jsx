@@ -6,8 +6,8 @@ export default function Contacto() {
     <section id="contacto" className={styles.contacto}>
       <div className={styles.container}>
         <div className={styles.presentacion}>
+          // eslint-disable-next-line @next/next/no-img-element
           <img src="/perfil.jpg" alt="Mi fotografía" className={styles.photo} />
-
           <div className={styles.contactInfo}>
             <p className={styles.eyebrow}>CONTACTO</p>
 
@@ -34,7 +34,7 @@ export default function Contacto() {
               </a>
 
               <a
-                href="https://github.com/"
+                href="https://github.com/galangallardoangel"
                 target="_blank"
                 rel="noreferrer"
                 aria-label="GitHub"
