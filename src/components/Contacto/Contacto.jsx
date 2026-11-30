@@ -6,8 +6,9 @@ export default function Contacto() {
     <section id="contacto" className={styles.contacto}>
       <div className={styles.container}>
         <div className={styles.presentacion}>
-          // eslint-disable-next-line @next/next/no-img-element
+          {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/perfil.jpg" alt="Mi fotografía" className={styles.photo} />
+
           <div className={styles.contactInfo}>
             <p className={styles.eyebrow}>CONTACTO</p>
 
@@ -18,7 +19,10 @@ export default function Contacto() {
               quieres conocerme, estaré encantado de escucharte.
             </p>
 
-            <a href="mailto:" className={styles.email}>
+            <a
+              href="mailto:galangallardoangel@gmail.com"
+              className={styles.email}
+            >
               galangallardoangel@gmail.com
             </a>
 
