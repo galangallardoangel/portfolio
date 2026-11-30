@@ -48,7 +48,7 @@ export default function Contacto() {
               </a>
 
               <a
-                href="/cv.pdf"
+                href="/CV_ANGEL_GALAN_GALLARDO.pdf"
                 download
                 aria-label="Descargar CV"
                 title="Descargar CV"

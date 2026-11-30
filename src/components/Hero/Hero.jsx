@@ -78,7 +78,11 @@ export default function Hero() {
               </svg>
             </a>
 
-            <a href="/CV_ANGEL_GALAN.pdf" download className={styles.cvButton}>
+            <a
+              href="/CV_ANGEL_GALAN_GALLARDO.pdf"
+              download
+              className={styles.cvButton}
+            >
               <FaDownload />
               Descargar CV
             </a>
