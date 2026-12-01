@@ -28,7 +28,7 @@ export default function Contacto() {
 
             <div className={styles.socialLinks}>
               <a
-                href="https://www.linkedin.com/"
+                href="https://www.linkedin.com/in/%C3%A1ngel-gal%C3%A1n-gallardo/"
                 target="_blank"
                 rel="noreferrer"
                 aria-label="LinkedIn"
@@ -52,7 +52,7 @@ export default function Contacto() {
               </a>
 
               <a
-                href="/CV_ANGEL_GALAN_GALLARDO.pdf"
+                href="/CV_ANGEL_GALAN_GALLARDO_DEV.pdf"
                 download
                 aria-label="Descargar CV"
                 title="Descargar CV"

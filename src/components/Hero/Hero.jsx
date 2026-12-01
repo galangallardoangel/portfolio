@@ -79,7 +79,7 @@ export default function Hero() {
             </a>
 
             <a
-              href="/CV_ANGEL_GALAN_GALLARDO.pdf"
+              href="/CV_ANGEL_GALAN_GALLARDO_DEV.pdf"
               download
               className={styles.cvButton}
             >
